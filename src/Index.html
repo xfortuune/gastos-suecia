@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base target="_blank">
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<?!= incluir('Estilos') ?>
+</head>
+<body>
+<nav id="nav" aria-label="Secciones"></nav>
+<main id="vista" tabindex="-1"><p class="cargando">Cargando tus gastos…</p></main>
+<dialog id="panel"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<input type="file" id="fTicket" accept="application/pdf,image/*" multiple hidden>
+<input type="file" id="fCsv" accept=".csv,text/csv" multiple hidden>
+<input type="file" id="fFolleto" accept="application/pdf,image/*" multiple hidden>
+<?!= incluir('App') ?>
+</body>
+</html>

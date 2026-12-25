@@ -1,0 +1,13 @@
+node_modules/
+samples/
+*.csv
+*.pdf
+.clasprc.json
+.clasp.json
+.env*
+*token*.json
+config.local.*
+dist/
+src/Personal.js
+.claude/
+LEEME-PRIMERO.md

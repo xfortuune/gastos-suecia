@@ -1,0 +1,1 @@
+{"name":"gastos-suecia","version":"0.1.0","private":true,"devDependencies":{"@google/clasp":"^3.4.1"},"scripts":{"test":"node --test tests/"}}

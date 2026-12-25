@@ -1,0 +1,9 @@
+/** Copia este archivo como src/Personal.js y pon tus datos. */
+const PERSONAL = {
+  presupuesto: { total: 0, comida: 0, alquiler: 0, suscripciones: 0, transporte: 0, otros: 0 },
+  tiendas: {
+    ICA: { nombre: 'ICA ...', url: 'https://www.ica.se/erbjudanden/<tu-tienda>/' },
+    Willys: { nombre: 'Willys ...', url: 'https://www.willys.se/erbjudanden/butik' },
+    Lidl: { nombre: 'Lidl', url: 'https://www.lidl.se/' }
+  }
+};
